@@ -1,0 +1,7 @@
+name: linker-kozak
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python>=3.9,<3.13
+  - biopython>=1.80
